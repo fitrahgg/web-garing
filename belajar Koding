@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+h1 {
+  color: yellow;
+  text-align: center;
+}
+
+p {
+  color: green;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>halo ntyet, jadi gini...</h1>
+<p>      Ini web pertama gua bang, agak maaf kalo ga jelas soalnya baru belajar hal dasar codingan111.  </p>
+<a href="https://google.com">Klik ini</a>
+</body>
+</html>
